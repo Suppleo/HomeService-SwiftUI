@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Your existing keys -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>com.hp.w3.umt1.gamescreen.HomeService</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>momopartner</string>
+            </array>
+        </dict>
+        <!-- Add Google Sign-In URL scheme here -->
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLName</key>
+            <string>Google Sign In</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <!-- Replace YOUR_GOOGLE_CLIENT_ID with your actual reversed client ID -->
+                <string>com.googleusercontent.apps.1066780273597-31k6eqsc7og6ijnmu2an751b9o1d0r3i</string>
+            </array>
+        </dict>
+    </array>
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>momo</string>
+        <string>googlechromes</string>
+        <string>google</string>
+    </array>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+    <!-- Add Google Client ID -->
+    <key>GIDClientID</key>
+    <string>1066780273597-31k6eqsc7og6ijnmu2an751b9o1d0r3i.apps.googleusercontent.com</string>
+</dict>
+</plist>

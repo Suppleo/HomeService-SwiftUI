@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Xcode workspace
+*.xcworkspace
